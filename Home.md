@@ -1,1 +1,42 @@
 Welcome to the laravel-breeze-react wiki!
+
+Program ini dibuat menggunakan laravel-breeze untuk menggabungkan react kedalam laravel
+
+*Composser
+*Node.Js
+
+how to create project:
+
+**Terminal**
+
+1. Buat Project
+
+`composer create-project laravel/laravel laravel-breeze-react`
+
+2. masuk ke folder project yang sudah dibuat 
+
+`cd laravel-breeze-react`
+
+3. Install Breeze
+
+`composer require laravel/breeze --dev`
+
+4. Install React
+
+`php artisan breeze:install react`
+
+5. Instal Dependency
+
+`npm install`
+
+Pastikan Vite sudah termasuk dalam installasi, jika belum makan install vite plugin
+
+`npm install @vitejs/plugin-react`
+
+Pastikan Konfigurasi vite.config.js
+
+![image](https://github.com/user-attachments/assets/6fc6935e-e436-49d3-8551-fdebbd202a72)
+
+
+
+
