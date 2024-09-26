@@ -14,7 +14,11 @@ if Clone:
 
 Set .Env
 
-'php artisan key:generate'
+`php artisan key:generate`
+
+
+***
+
 
 
 
