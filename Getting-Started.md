@@ -2,10 +2,23 @@ Welcome to the laravel-breeze-react wiki!
 
 Program ini dibuat menggunakan laravel-breeze untuk menggabungkan react kedalam laravel
 
-*Composser
+*Composer
+
 *Node.Js
 
-how to create project:
+if Clone:
+
+`composer install` 
+
+`npm install`
+
+Set .Env
+
+'php artisan key:generate'
+
+
+
+how to create New project:
 
 **Terminal**
 
