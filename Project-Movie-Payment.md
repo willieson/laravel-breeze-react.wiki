@@ -1,6 +1,7 @@
 Welcome to the laravel-breeze-react wiki!
 
 [Sprint Aplikasi Klik disini](https://trello.com/invite/b/66fb65dc70a7704296833531/ATTI210ec07eda441fd0c44606583723fdab427F0A44/creative-movie)
+![image](https://github.com/user-attachments/assets/59848342-2f0f-4864-80b2-c7487843667e)
 
 Program ini dibuat menggunakan laravel-breeze untuk menggabungkan react kedalam laravel
 
